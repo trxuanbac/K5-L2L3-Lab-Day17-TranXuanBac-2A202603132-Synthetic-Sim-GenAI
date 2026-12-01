@@ -1,0 +1,452 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Day17-ai-images</name>
+    </task>
+  </meta>
+  <image id="0" name="g1_01.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="787" ytl="119" xbr="1371" ybr="620">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="662" ytl="403" xbr="804" ybr="506">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1372" ytl="368" xbr="1466" ybr="613">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="1" name="g1_02.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="526" ytl="0" xbr="1280" ybr="821">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1286" ytl="492" xbr="1318" ybr="535">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="448" ytl="438" xbr="528" ybr="627">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="2" name="g1_03.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="620" ytl="85" xbr="1235" ybr="812">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="278" ytl="454" xbr="463" ybr="587">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1229" ytl="426" xbr="1308" ybr="623">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="3" name="g1_04.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="523" ytl="17" xbr="1170" ybr="727">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="262" ytl="407" xbr="313" ybr="447">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="315" ytl="406" xbr="348" ybr="447">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="469" ytl="408" xbr="498" ybr="437">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="360" ytl="406" xbr="382" ybr="445">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="375" ytl="405" xbr="396" ybr="453">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1150" ytl="342" xbr="1222" ybr="668">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="4" name="g2_01.png" width="1672" height="941">
+    <box label="car" occluded="1" z_order="0" xtl="277" ytl="432" xbr="323" ybr="484">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="420" ytl="435" xbr="474" ybr="471">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="470" ytl="435" xbr="526" ybr="477">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="820" ytl="427" xbr="1041" ybr="506">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="672" ytl="400" xbr="789" ybr="621">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="5" name="g2_02.png" width="1672" height="941">
+    <box label="car" occluded="0" z_order="0" xtl="594" ytl="406" xbr="790" ybr="555">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1049" ytl="351" xbr="1202" ybr="710">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1143" ytl="368" xbr="1345" ybr="740">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1420" ytl="427" xbr="1444" ybr="491">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="6" name="g2_03.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="713" ytl="276" xbr="823" ybr="396">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="483" ytl="340" xbr="699" ybr="488">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="888" ytl="327" xbr="1039" ybr="610">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="7" name="g2_04.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="927" ytl="328" xbr="1164" ybr="576">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="702" ytl="446" xbr="880" ybr="578">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="862" ytl="469" xbr="911" ybr="498">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="374" ytl="404" xbr="499" ybr="682">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="608" ytl="443" xbr="629" ybr="506">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1214" ytl="404" xbr="1341" ybr="676">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1452" ytl="462" xbr="1484" ybr="567">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="8" name="g3_01.png" width="1672" height="941">
+    <box label="car" occluded="0" z_order="0" xtl="400" ytl="392" xbr="746" ybr="630">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1061" ytl="400" xbr="1330" ybr="606">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="169" ytl="348" xbr="327" ybr="755">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="904" ytl="410" xbr="927" ybr="458">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="941" ytl="415" xbr="965" ybr="454">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1347" ytl="343" xbr="1488" ybr="696">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="9" name="g3_02.png" width="1672" height="941">
+    <box label="car" occluded="0" z_order="0" xtl="456" ytl="420" xbr="692" ybr="646">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="907" ytl="477" xbr="932" ybr="497">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1128" ytl="438" xbr="1550" ybr="748">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="194" ytl="423" xbr="325" ybr="782">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="726" ytl="447" xbr="772" ybr="588">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="822" ytl="467" xbr="844" ybr="520">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="880" ytl="479" xbr="900" ybr="513">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1016" ytl="456" xbr="1076" ybr="632">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="10" name="g3_03.png" width="1672" height="941">
+    <box label="car" occluded="1" z_order="0" xtl="195" ytl="334" xbr="629" ybr="720">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="877" ytl="371" xbr="1028" ybr="438">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="603" ytl="324" xbr="734" ybr="734">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="784" ytl="347" xbr="838" ybr="502">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="832" ytl="362" xbr="883" ybr="502">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="11" name="g3_04.png" width="1672" height="941">
+    <box label="car" occluded="1" z_order="0" xtl="44" ytl="321" xbr="546" ybr="720">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1173" ytl="320" xbr="1373" ybr="542">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="516" ytl="280" xbr="658" ybr="726">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="666" ytl="313" xbr="788" ybr="660">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1033" ytl="316" xbr="1092" ybr="469">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="12" name="g4_01.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="676" ytl="424" xbr="858" ybr="602">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="934" ytl="505" xbr="1069" ybr="610">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1256" ytl="474" xbr="1299" ybr="638">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="13" name="g4_02.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="642" ytl="302" xbr="774" ybr="470">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="738" ytl="392" xbr="920" ybr="542">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1086" ytl="364" xbr="1170" ybr="571">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="14" name="g4_03.png" width="1673" height="940">
+    <box label="bus" occluded="0" z_order="0" xtl="860" ytl="434" xbr="929" ybr="509">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="624" ytl="450" xbr="822" ybr="592">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="326" ytl="456" xbr="401" ybr="618">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="15" name="g4_04.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="902" ytl="338" xbr="1066" ybr="526">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="644" ytl="430" xbr="900" ybr="632">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1113" ytl="405" xbr="1432" ybr="626">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="185" ytl="383" xbr="269" ybr="672">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="636" ytl="434" xbr="656" ybr="491">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1058" ytl="439" xbr="1079" ybr="490">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="16" name="g5_01.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="175" ytl="216" xbr="672" ybr="628">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="3" ytl="399" xbr="87" ybr="484">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="698" ytl="421" xbr="990" ybr="673">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="750" ytl="408" xbr="834" ybr="444">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="978" ytl="396" xbr="1312" ybr="634">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="8" ytl="378" xbr="275" ybr="721">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="400" ytl="394" xbr="575" ybr="711">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="692" ytl="427" xbr="713" ybr="468">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="718" ytl="426" xbr="739" ybr="472">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="944" ytl="422" xbr="973" ybr="494">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="975" ytl="428" xbr="1002" ybr="475">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1310" ytl="423" xbr="1333" ybr="476">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1392" ytl="405" xbr="1446" ybr="560">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1436" ytl="390" xbr="1496" ybr="575">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1547" ytl="392" xbr="1632" ybr="609">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1470" ytl="404" xbr="1566" ybr="645">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="17" name="g5_02.png" width="1672" height="941">
+    <box label="bus" occluded="1" z_order="0" xtl="1069" ytl="156" xbr="1667" ybr="599">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="612" ytl="397" xbr="962" ybr="736">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="882" ytl="400" xbr="937" ybr="450">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="906" ytl="376" xbr="1219" ybr="627">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="206" ytl="400" xbr="267" ybr="515">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="305" ytl="394" xbr="352" ybr="524">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="346" ytl="407" xbr="404" ybr="510">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="413" ytl="396" xbr="457" ybr="494">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="439" ytl="392" xbr="568" ybr="634">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="540" ytl="400" xbr="566" ybr="473">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="574" ytl="401" xbr="604" ybr="478">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="591" ytl="391" xbr="660" ybr="499">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="645" ytl="400" xbr="677" ybr="453">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+  <image id="18" name="g5_03.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="939" ytl="252" xbr="1327" ybr="542">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="86" ytl="361" xbr="608" ybr="732">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="518" ytl="402" xbr="664" ybr="585">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="602" ytl="402" xbr="734" ybr="528">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="672" ytl="389" xbr="796" ybr="500">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="772" ytl="395" xbr="810" ybr="423">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="879" ytl="410" xbr="905" ybr="445">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="775" ytl="362" xbr="909" ybr="594">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="892" ytl="388" xbr="971" ybr="549">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1322" ytl="425" xbr="1344" ybr="486">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1387" ytl="414" xbr="1418" ybr="502">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1455" ytl="368" xbr="1520" ybr="551">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1514" ytl="381" xbr="1583" ybr="569">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1570" ytl="385" xbr="1607" ybr="513">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1599" ytl="378" xbr="1672" ybr="570">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="19" name="g5_04.png" width="1672" height="941">
+    <box label="bus" occluded="0" z_order="0" xtl="801" ytl="316" xbr="1176" ybr="668">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="0" ytl="493" xbr="450" ybr="796">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="0" ytl="530" xbr="44" ybr="578">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="33" ytl="526" xbr="65" ybr="579">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="397" ytl="492" xbr="606" ybr="657">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="723" ytl="522" xbr="769" ybr="576">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="556" ytl="465" xbr="746" ybr="838">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="742" ytl="479" xbr="856" ybr="733">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1181" ytl="486" xbr="1218" ybr="628">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1210" ytl="484" xbr="1257" ybr="644">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1270" ytl="468" xbr="1328" ybr="667">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1306" ytl="477" xbr="1350" ybr="649">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1351" ytl="459" xbr="1424" ybr="684">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1415" ytl="436" xbr="1514" ybr="702">
+      <attribute name="source">fixed</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1511" ytl="446" xbr="1603" ybr="736">
+      <attribute name="source">fixed</attribute>
+    </box>
+  </image>
+</annotations>
